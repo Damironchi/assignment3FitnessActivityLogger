@@ -9,10 +9,8 @@ import com.company.repositories.interfaces.IUserRepository;
 
 public class Main {
 
-    public static void main(String[] args) {
-        // Here you specify which DB and UserRepository to use
-        // And changing DB should not affect to whole code
-        IDB db = new PostgresDB("jdbc:postgresql://localhost:5432", "postgres", "0000", "somedb");
+    public static void main(String[] args) {1
+        IDB db = new PostgresDB("jdbc:postgresql://localhost:5432", "postgres", "0000", "fitness_db");
         IUserRepository repo = new UserRepository(db);
         IUserController controller = new UserController(repo);
 
